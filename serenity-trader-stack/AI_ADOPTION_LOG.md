@@ -471,3 +471,26 @@
   - As Anthropic Hits the Road, Quality Is Still Winning the AI Budget
   - Google Workspace vs. Microsoft 365
   - Enterprise AI Adoption Report, Q3 2026: Shadow AI – Xensam
+
+## 2026-12-05
+- 本周提及热度排序 (受益标的): Anthropic (via GOOGL/AMZN investment)(5), OpenAI (via MSFT infra/investment)(4), Google/GOOGL(4)
+- 消费端App排名:
+  - The AI app race: App Store Ranks Today · AppWinners
+  - Top AI apps, ranked daily across iOS and Android · Ascension
+  - Ascension weekly leaderboard of consumer AI apps, week of Nov 30, 2026
+  - ChatGPT, Claude and Gemini: Where AI Apps Rank on the App Store | AppTrack Ninja
+- 开发者/API调用份额:
+  - LLM Rankings | OpenRouter
+  - Tidelines.ai | Live LLM Market Share & Token Usage Tracker
+  - Most used AI models
+  - AI Model Rankings: Most Used LLMs on OpenRouter | dailyai.report
+- 网站流量对比:
+  - ChatGPT vs Claude vs Gemini vs Perplexity | Similarweb
+  - AI Chatbot Market Share: ChatGPT vs Gemini vs Claude
+  - Top AI Chatbots and Tools Websites Ranking | Similarweb
+  - ChatGPT's Growth Rebounds As Claude and Gemini Trail Behind - Business Insider
+- 企业级采用率:
+  - The State of Enterprise AI: Budgets Are Growing & Platform Lineups Remain in Flux | Morning Consult
+  - Google Workspace vs. Microsoft 365
+  - Enterprise AI Adoption Report, Q3 2026: Shadow AI – Xensam
+  - User Illusion: Licenses Don't Equal Adoption - Digital Product Reports
