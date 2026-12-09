@@ -14,10 +14,10 @@
 ## 📈 Live Performance
 
 <!-- PERFORMANCE:START -->
-**Since 2026-07-16 (current live system):** Account **-5.44%** vs SPY **-4.42%** (underperforming SPY by 1.02pp)
+**Since 2026-07-16 (current live system):** Account **-5.45%** vs SPY **-4.95%** (underperforming SPY by 0.50pp)
 **All-time, net of all deposits/withdrawals:** **-6.95%**
 
-_Last updated: 2026-12-09 19:00 UTC — percentage returns only, position size/equity not disclosed._
+_Last updated: 2026-12-09 19:30 UTC — percentage returns only, position size/equity not disclosed._
 <!-- PERFORMANCE:END -->
 
 
