@@ -494,3 +494,26 @@
   - Google Workspace vs. Microsoft 365
   - Enterprise AI Adoption Report, Q3 2026: Shadow AI – Xensam
   - User Illusion: Licenses Don't Equal Adoption - Digital Product Reports
+
+## 2026-12-12
+- 本周提及热度排序 (受益标的): OpenAI (via MSFT infra/investment)(4), Google/GOOGL(4), Anthropic (via GOOGL/AMZN investment)(4)
+- 消费端App排名:
+  - The AI app race: App Store Ranks Today · AppWinners
+  - Top AI apps, ranked daily across iOS and Android · Ascension
+  - Ascension weekly leaderboard of consumer AI apps, week of Dec 7, 2026
+  - ChatGPT, Claude and Gemini: Where AI Apps Rank on the App Store | AppTrack Ninja
+- 开发者/API调用份额:
+  - LLM Rankings | OpenRouter
+  - Most used AI models (OpenRouter) | BenchLeader
+  - Tidelines.ai | Live LLM Market Share & Token Usage Tracker
+  - State of AI 2026 | OpenRouter
+- 网站流量对比:
+  - ChatGPT vs Claude vs Gemini vs Perplexity | Similarweb
+  - AI Product Rankings | UniqueBase
+  - Claude Takes Share From Both ChatGPT And Gemini In Generative AI Traffic In November 2026: SimilarWeb Data
+  - Top AI tools websites by traffic · Vaneform
+- 企业级采用率:
+  - The State of Enterprise AI: Budgets Are Growing & Platform Lineups Remain in Flux | Morning Consult
+  - State of AI Usage Report 2026 - LayerXLayerX
+  - Enterprise AI Adoption Report, Q3 2026: Shadow AI – Xensam
+  - Google Workspace vs. Microsoft 365
