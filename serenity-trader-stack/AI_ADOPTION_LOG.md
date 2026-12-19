@@ -517,3 +517,26 @@
   - State of AI Usage Report 2026 - LayerXLayerX
   - Enterprise AI Adoption Report, Q3 2026: Shadow AI – Xensam
   - Google Workspace vs. Microsoft 365
+
+## 2026-12-19
+- 本周提及热度排序 (受益标的): Google/GOOGL(4), OpenAI (via MSFT infra/investment)(3), Anthropic (via GOOGL/AMZN investment)(3)
+- 消费端App排名:
+  - The AI app race: App Store Ranks Today · AppWinners
+  - Top AI apps, ranked daily across iOS and Android · Ascension
+  - AI Apps in the App Store and Google Play Charts, Week by Week | AI.info
+  - N/A
+- 开发者/API调用份额:
+  - LLM Rankings | OpenRouter
+  - Most used AI models (OpenRouter) | BenchLeader
+  - State of AI 2026 | OpenRouter
+  - Most used AI models (19 Dec 2026): DeepSeek V4.1 Flash 1017
+- 网站流量对比:
+  - ChatGPT vs Claude vs Gemini vs Perplexity | Similarweb
+  - gemini.google.com vs chatgpt.com Traffic Comparison | Similarweb
+  - AI Chatbot Market Share: ChatGPT vs Gemini vs Claude
+  - Top AI tools websites by traffic · Vaneform
+- 企业级采用率:
+  - The State of Enterprise AI: Budgets Are Growing & Platform Lineups Remain in Flux | Morning Consult
+  - Enterprise AI Adoption Report, Q3 2026: Shadow AI – Xensam
+  - Google Workspace vs. Microsoft 365
+  - State of AI Usage Report 2026 - LayerXLayerX
