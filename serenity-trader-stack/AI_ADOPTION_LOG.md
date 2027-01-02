@@ -558,3 +558,16 @@
   - Google Workspace vs. Microsoft 365
   - Enterprise AI Adoption Report, Q3 2026: Shadow AI – Xensam
   - User Illusion: Licenses Don't Equal Adoption - Digital Product Reports
+
+## 2027-01-02
+- 本周没有抓到明确的采用率信号 (搜索结果不含已知模型/产品名)
+- 消费端App排名:
+  - The AI apps in the store charts | AI.info
+  - The AI app race: App Store Ranks Today · AppWinners
+  - N/A
+  - App Store charts · Worldwide · Free · apprank.day
+- 企业级采用率:
+  - The State of Enterprise AI: Budgets Are Growing & Platform Lineups Remain in Flux | Morning Consult
+  - Google Workspace vs. Microsoft 365
+  - User Illusion: Licenses Don't Equal Adoption - Digital Product Reports
+  - Enterprise AI Adoption Report, Q3 2026: Shadow AI – Xensam
